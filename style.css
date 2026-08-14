@@ -10,7 +10,7 @@ body {
     #0c2552 80%,   /* Deep Royal Blue */
     #051126 100%   /* Dark Midnight Navy (Bottom-Right) */
   );
-  background-attachment: fixed;
+ 
 }
 .Header {
     display: flex;
@@ -52,24 +52,57 @@ body {
   width: 100%;
   height:800px;
   object-fit: cover;
+  border-radius: 18px;
+  border-color: #3b72bf;
 }
-.body{
-  height:400px;
-  display: flex;
+.body-container {
+  position: absolute;
+  width: 100%;
+  height: 400x;
+  display:grid;
+  grid-template-columns: repeat(3, 1fr);
 }
+
+
+
 .song {
-height:400px;
-width:100%;
-border: 2px solid black;
-border-radius: 12px;
-overflow: hidden; 
+  position:relative;
+  
+  margin: 15px;
+  height: 400px;
+  border: 2px solid black;
+  border-radius: 18px;
+  overflow: hidden;
+  box-shadow: 0 8px 20px rgba(0, 0, 0, 0.4);
+
+  /* 2. Rotate AND push outward into the 3D circle radius */
+  
 }
 .song img{
-  display: block;
+ width: 100%;
   border-radius: 12px;
   height: 100%;
-  width: 100%;
+ 
   /* height :auto;
   width :auto; */
   object-fit: cover;
 }
+.song i {
+  position: absolute;
+  top: 50%;
+  left: 50%;
+  transform: translate(-50%, -50%);
+  height:20px;
+  width:20px;
+  font-size : 30px;
+  color: #ffffff;
+  cursor: pointer;
+ z-index: 2;
+
+}
+
+.song:hover {
+transform: translateY(-8px);
+box-shadow: 0 10px 20px rgba(0,0,0,0.4);
+}
+
